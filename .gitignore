@@ -1,0 +1,26 @@
+# ── Secrets (never commit) ────────────────────────────────────────────────────
+.env
+
+# ── Large generated/data files (stored in S3, not git) ───────────────────────
+rag_documents.csv
+bio_chunks_with_embeddings.json
+bio_index.faiss
+bio_index_meta.json
+*.zip
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# ── OS / editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

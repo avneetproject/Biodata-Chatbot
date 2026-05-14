@@ -1,0 +1,15 @@
+# Core RAG pipeline
+anthropic>=0.75.0
+sentence-transformers>=2.3.0
+faiss-cpu>=1.7.4
+rank-bm25>=0.2.2
+numpy>=1.24.0
+pandas>=2.0.0
+tqdm>=4.65.0
+
+# Environment + AWS
+python-dotenv>=1.0.0
+boto3>=1.28.0
+
+# Streamlit UI
+streamlit>=1.30.0
